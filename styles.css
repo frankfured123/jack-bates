@@ -141,8 +141,7 @@ body {
 .topbar {
   flex-shrink: 0;
   background:
-    linear-gradient(158deg, rgba(255,255,255,.07) 0 41.5%, rgba(255,255,255,0) 42.7%),
-    linear-gradient(100deg, rgb(8,87,173) 0%, rgb(11,133,212) 100%);
+    linear-gradient(90deg, rgb(8,87,173) 0%, rgb(13,135,214) 100%);
   display: flex; align-items: center; justify-content: space-between;
   padding: calc(169*var(--v)) calc(94*var(--u)) calc(57*var(--v)) calc(56*var(--u));
 }
@@ -180,7 +179,7 @@ body {
 .tab.active { color: var(--blue-ink); }
 
 /* ───────────────── Loading ───────────────── */
-#loading { z-index: 20; background: linear-gradient(100deg, #0857AD 0%, #0B85D4 100%);
+#loading { z-index: 20; background: linear-gradient(90deg, #0857AD 0%, #0D87D6 100%);
            display: flex; flex-direction: column; }
 
 .loading-body {
@@ -215,7 +214,7 @@ body {
 }
 
 /* ───────────────── Home ───────────────── */
-#home { z-index: 10; background: linear-gradient(100deg, #0857AD 0%, #0B85D4 100%); display: flex; flex-direction: column; }
+#home { z-index: 10; background: linear-gradient(90deg, #0857AD 0%, #0D87D6 100%); display: flex; flex-direction: column; }
 
 .sheet {
   flex: 1; background: var(--sheet);
@@ -347,7 +346,7 @@ body {
 }
 
 /* ───────────────── Wallet ───────────────── */
-#wallet { z-index: 15; background: linear-gradient(100deg, #0857AD 0%, #0B85D4 100%); display: flex; flex-direction: column; }
+#wallet { z-index: 15; background: linear-gradient(90deg, #0857AD 0%, #0D87D6 100%); display: flex; flex-direction: column; }
 
 .topbar--title {
   justify-content: center;
@@ -384,8 +383,7 @@ body {
 .lic-top {
   flex-shrink: 0; position: relative; z-index: 3; height: calc(442*var(--v));
   background:
-    linear-gradient(163deg, rgb(232,164,87) 0 37%, rgba(232,164,87,0) 39.5%),
-    linear-gradient(90deg, rgb(232,164,87) 0%, rgb(245,209,125) 100%);
+    linear-gradient(90deg, rgb(232,164,87) 0%, rgb(248,212,128) 100%);
   background-size: calc(1290*var(--u)) calc(568*var(--v));
 }
 /* The 126 units below the bar scroll away with the content, exactly as the app
@@ -402,8 +400,7 @@ body {
 .lic-headband {
   position: relative; height: calc(126*var(--v));
   background:
-    linear-gradient(163deg, rgb(232,164,87) 0 37%, rgba(232,164,87,0) 39.5%),
-    linear-gradient(90deg, rgb(232,164,87) 0%, rgb(245,209,125) 100%);
+    linear-gradient(90deg, rgb(232,164,87) 0%, rgb(248,212,128) 100%);
   background-size: calc(1290*var(--u)) calc(568*var(--v));
   background-position: 0 calc(-442*var(--v));
 }
@@ -544,10 +541,10 @@ body {
 .scroll-wrap > .sheet  { overflow: visible; flex: none; }
 
 /* ───────────── Show QR ───────────── */
-#showqr   { z-index: 12; background: linear-gradient(100deg, #0857AD 0%, #0B85D4 100%); display: flex; flex-direction: column; }
-#scanqr   { z-index: 12; background: linear-gradient(100deg, #0857AD 0%, #0B85D4 100%); display: flex; flex-direction: column; }
-#messages { z-index: 12; background: linear-gradient(100deg, #0857AD 0%, #0B85D4 100%); display: flex; flex-direction: column; }
-#settings { z-index: 14; background: linear-gradient(100deg, #0857AD 0%, #0B85D4 100%); display: flex; flex-direction: column; }
+#showqr   { z-index: 12; background: linear-gradient(90deg, #0857AD 0%, #0D87D6 100%); display: flex; flex-direction: column; }
+#scanqr   { z-index: 12; background: linear-gradient(90deg, #0857AD 0%, #0D87D6 100%); display: flex; flex-direction: column; }
+#messages { z-index: 12; background: linear-gradient(90deg, #0857AD 0%, #0D87D6 100%); display: flex; flex-direction: column; }
+#settings { z-index: 14; background: linear-gradient(90deg, #0857AD 0%, #0D87D6 100%); display: flex; flex-direction: column; }
 
 .topbar--plain { justify-content: flex-start; height: calc(360*var(--v)); padding: 0; }
 .plain-sheet { display: flex; flex-direction: column; align-items: center; text-align: center;
@@ -604,8 +601,8 @@ body {
   position: absolute; left: 50%; top: calc(299*var(--v));
   width: calc(122*var(--u)); height: calc(122*var(--u));
   margin-left: calc(-61*var(--u));
-  border-radius: 50%; background: #FCF5FE;
-  box-shadow: 0 calc(6*var(--u)) calc(18*var(--u)) rgba(60,6,22,.22);
+  border-radius: 50%; background: #FFFFFF;
+  box-shadow: 0 calc(6*var(--u)) calc(18*var(--u)) rgba(8,40,80,.22);
   display: flex; align-items: center; justify-content: center;
   z-index: 5; pointer-events: none; opacity: 0;
   transform: translateY(0);
@@ -629,7 +626,7 @@ body {
 .pull-spin { width: calc(54*var(--u)); height: calc(54*var(--u)); flex: none;
              animation: spinner-rotate 2s linear infinite; }
 .pull-spin circle {
-  fill: none; stroke: #505050; stroke-width: 5; stroke-linecap: round;
+  fill: none; stroke: #0857AD; stroke-width: 5; stroke-linecap: round;
   transform-origin: 50% 50%;
   animation: spinner-dash 1.9s ease-in-out infinite;
 }
@@ -647,7 +644,7 @@ body {
 .sheet.settle  { transition: padding-top .24s ease-out; }
 
 /* ───────────── Add Credentials ───────────── */
-#addcred { z-index: 16; background: linear-gradient(100deg, #0857AD 0%, #0B85D4 100%);
+#addcred { z-index: 16; background: linear-gradient(90deg, #0857AD 0%, #0D87D6 100%);
            display: flex; flex-direction: column; }
 #addcred .sheet { padding-top: calc(60*var(--v)); }
 .addcred-copy {
@@ -769,8 +766,7 @@ body {
 .explain::before {                       /* blue behind the status bar */
   content: ""; position: absolute; inset: 0; z-index: -2;
   background:
-    linear-gradient(158deg, rgba(255,255,255,.07) 0 41.5%, rgba(255,255,255,0) 42.7%),
-    linear-gradient(100deg, rgb(8,87,173) 0%, rgb(11,133,212) 100%);
+    linear-gradient(90deg, rgb(8,87,173) 0%, rgb(13,135,214) 100%);
 }
 .explain::after {                        /* the page itself */
   content: ""; position: absolute; left: 0; right: 0; bottom: 0; z-index: -1;
@@ -832,14 +828,13 @@ body {
 
 
 /* ══════════ Message detail (f2099) ══════════ */
-#msgdetail { z-index: 18; background: linear-gradient(100deg, #0857AD 0%, #0B85D4 100%);
+#msgdetail { z-index: 18; background: linear-gradient(90deg, #0857AD 0%, #0D87D6 100%);
              display: flex; flex-direction: column; }
 .topbar--msg {
   flex-shrink: 0; display: flex; align-items: center; justify-content: space-between;
   padding: calc(236*var(--v)) calc(56*var(--u)) calc(52*var(--v));
   background:
-    linear-gradient(158deg, rgba(255,255,255,.07) 0 41.5%, rgba(255,255,255,0) 42.7%),
-    linear-gradient(100deg, rgb(8,87,173) 0%, rgb(11,133,212) 100%);
+    linear-gradient(90deg, rgb(8,87,173) 0%, rgb(13,135,214) 100%);
 }
 .topbar--msg .msg-back { display: flex; align-items: center; gap: calc(18*var(--u));
                          color: #fff; font-size: calc(58*var(--u)); cursor: pointer; }

@@ -415,8 +415,8 @@
     var badge = document.createElement('div');
     badge.className = 'pull-badge';
     badge.innerHTML = '<svg viewBox="0 0 40 40" aria-hidden="true">' +
-      '<path d="M31 20a11 11 0 1 1-3.6-8.1" fill="none" stroke="#620F29" stroke-width="4.4" stroke-linecap="round"/>' +
-      '<path d="M9.6 25.6 8 16.4l9.2 1.6z" fill="#620F29"/></svg>';
+      '<path d="M31 20a11 11 0 1 1-3.6-8.1" fill="none" stroke="#0857AD" stroke-width="4.4" stroke-linecap="round"/>' +
+      '<path d="M9.6 25.6 8 16.4l9.2 1.6z" fill="#0857AD"/></svg>';
     var label = document.createElement('div');
     label.className = 'pull-label';
     label.innerHTML = '<svg class="pull-spin" viewBox="0 0 54 54" aria-hidden="true">' +
@@ -445,8 +445,9 @@
         sheet.classList.remove('refreshing');
         label.classList.remove('on');
         after(260, function () { sheet.classList.remove('settle'); busy = false; });
-        var stamp = document.getElementById('refreshStamp');
-        if (stamp) stamp.textContent = formatStamp(new Date());
+        // the licence's timestamp element is #refreshedAt; the old code
+        // looked for #refreshStamp, so pulling to refresh never moved the clock
+        stampNow();
       });
     }
     function start(cy) { if (sheet.scrollTop <= 0 && !busy) { y0 = cy; badge.classList.remove('snap'); } }
